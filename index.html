@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SAFEZONE | Gestión de riesgos</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- PÁGINA PRINCIPAL -->
+  <section id="paginaPublica">
+    <header class="public-header">
+      <div class="logo">
+        <div class="marca">SZ</div>
+        <div>
+          <h2>SAFEZONE</h2>
+          <small>Sistema de gestión y prevención de riesgos</small>
+        </div>
+      </div>
+      <header class="encabezado-institucion">
+   <img src="logo.jpeg" alt="Logo de la institución" 
+     style="width: 65px; height: 65px; object-fit: contain; border-radius: 8px;">
+
+    <div>
+        <h2>Unidad Educativa Fiscal
+        "Réplica Vicente Rocafuerte"</h2>
+
+        <p>Reportar, prevenir y proteger.
+        ¡La seguridad es responsabilidad de todos!</p>
+    </div>
+</header>
+      <button class="boton boton-admin" id="abrirLoginAdmin">
+        Acceso administrador
+      </button>
+    </header>
+
+    <main class="public-contenido">
+      <section class="bienvenida">
+        <div>
+          <span class="etiqueta">PREVENCIÓN Y SEGURIDAD ESCOLAR</span>
+          <h1>Un espacio más seguro para todos</h1>
+          <p>Tu seguridad es nuestra prioridad. Registra situaciones de riesgo dentro de la institución para facilitar su identificación, seguimiento y atención.</p>
+          <a href="#seccionReporte" class="boton boton-claro">Reportar una situación</a>
+        </div>
+        <div class="icono">🛡️</div>
+      </section>
+
+      <section class="seccion">
+        <div class="encabezado">
+          <h2>¿Cómo funciona SAFEZONE?</h2>
+          <p>Un proceso sencillo para comunicar situaciones que necesitan atención.</p>
+        </div>
+        <div class="pasos-grid">
+          <article class="paso">
+            <span>01</span>
+            <h3>Identifica</h3>
+            <p>Reconoce una condición que pueda representar un riesgo.</p>
+          </article>
+          <article class="paso">
+            <span>02</span>
+            <h3>Reporta</h3>
+            <p>Completa el formulario con información clara.</p>
+          </article>
+          <article class="paso">
+            <span>03</span>
+            <h3>Da seguimiento</h3>
+            <p>El personal responsable revisa y actualiza el reporte.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- FORMULARIO -->
+      <section class="seccion" id="seccionReporte">
+        <div class="encabezado">
+          <h2>Formulario de reporte</h2>
+          <p>Completa los campos para registrar una situación de riesgo.</p>
+        </div>
+
+        <form id="formularioReporteForm" class="formulario">
+          <div class="fila">
+            <div class="grupo">
+              <label for="nombreReportante">Nombre de quien reporta</label>
+              <input type="text" id="nombreReportante" required>
+            </div>
+
+            <div class="grupo">
+              <label for="cursoReportante">Curso / paralelo</label>
+              <select id="cursoReportante" required>
+                <option value="">Seleccione su curso</option>
+                <option>8vo EGB A</option><option>8vo EGB B</option>
+                <option>8vo EGB C</option><option>8vo EGB D</option>
+                <option>9no EGB A</option><option>9no EGB B</option>
+                <option>9no EGB C</option><option>9no EGB D</option>
+                <option>10mo EGB A</option><option>10mo EGB B</option>
+                <option>10mo EGB C</option><option>10mo EGB D</option>
+                <option>1ero Bachillerato A</option><option>1ero Bachillerato B</option>
+                <option>1ero Bachillerato C</option><option>1ero Bachillerato D</option>
+                <option>2do Bachillerato A</option><option>2do Bachillerato B</option>
+                <option>2do Bachillerato C</option><option>2do Bachillerato D</option>
+                <option>3ero Bachillerato A</option><option>3ero Bachillerato B</option>
+                <option>3ero Bachillerato C</option><option>3ero Bachillerato D</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grupo">
+            <label for="fechaReporte">Fecha del reporte</label>
+            <input type="date" id="fechaReporte" required>
+            <small>Se coloca automáticamente la fecha actual.</small>
+          </div>
+
+          <div class="grupo">
+            <label for="areaReporte">Área de la institución</label>
+            <select id="areaReporte" required>
+              <option value="">Seleccione un área</option>
+              <option>Patio principal</option>
+              <option>Patio secundario</option>
+              <option>Cancha deportiva</option>
+              <option>Áreas verdes</option>
+              <option>Aulas</option>
+              <option>Laboratorio de Informática 1</option>
+              <option>Laboratorio de Informática 2</option>
+              <option>Laboratorio de Ciencias</option>
+              <option>Biblioteca</option>
+              <option>Bar escolar</option>
+              <option>Comedor</option>
+              <option>Baños de estudiantes</option>
+              <option>Pasillos</option>
+              <option>Escaleras</option>
+              <option>Entrada principal</option>
+              <option>Salida de emergencia</option>
+              <option>Parqueadero</option>
+              <option>Otra área</option>
+            </select>
+          </div>
+
+          <div class="grupo">
+            <label for="tipoReporte">Tipo de situación</label>
+            <select id="tipoReporte" required>
+              <option value="">Seleccione el tipo</option>
+              <option>Infraestructura</option>
+              <option>Riesgo eléctrico</option>
+              <option>Obstáculo o caída</option>
+              <option>Señalización</option>
+              <option>Fuga de agua
+</option>
+              <option>Otro</option>
+            </select>
+          </div>
+
+          <div class="grupo">
+            <label for="descripcionReporte">Descripción de la situación</label>
+            <textarea id="descripcionReporte" required placeholder="Describe lo que ocurre..."></textarea>
+          </div>
+
+          <div class="grupo">
+            <label for="prioridadReporte">Nivel de prioridad</label>
+            <select id="prioridadReporte" required>
+              <option value="">Seleccione la prioridad</option>
+              <option>Baja</option>
+              <option>Media</option>
+              <option>Alta</option>
+            </select>
+          </div>
+
+          <div class="grupo">
+            <label for="fotoReporte">Fotografía como evidencia (opcional)</label>
+            <input type="file" id="fotoReporte" accept="image/*">
+            <small>Máximo 5 MB.</small>
+            <img id="vistaPreviaFoto" class="vista-previa-foto" hidden alt="Vista previa">
+            <button type="button" id="quitarFoto" class="boton boton-secundario" hidden>Quitar fotografía</button>
+          </div>
+
+          <button type="submit" class="boton">Enviar reporte</button>
+          <p id="mensaje" role="status"></p>
+        </form>
+      </section>
+
+      <section class="seccion">
+        <div class="encabezado">
+          <h2>Espacios de referencia</h2>
+          <p>Durante una emergencia, sigue las indicaciones del personal de la institución.</p>
+        </div>
+        <div class="areas-grid">
+          <article class="area-card"><div>🌳</div><h3>Patio principal</h3><p>Espacio abierto y alejado de ventanas.</p></article>
+          <article class="area-card"><div>🏟️</div><h3>Cancha deportiva</h3><p>Zona abierta para una evacuación ordenada.</p></article>
+          <article class="area-card"><div>🌿</div><h3>Áreas verdes</h3><p>Espacios abiertos, lejos de postes y cables.</p></article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <h3>SAFEZONE</h3>
+      <p>La prevención comienza con la información.</p>
+      <small>Proyecto educativo · Gestión y prevención de riesgos</small>
+    </footer>
+  </section>
+
+  <!-- ACCESO ADMINISTRADOR -->
+  <section id="pantallaLogin" class="pantalla-login" hidden>
+    <form id="formularioLogin" class="login-contenedor">
+      <div class="marca-login">SZ</div>
+      <h1>SAFE<span>ZONE</span></h1>
+      <p class="login-eslogan">Acceso exclusivo para el administrador</p>
+
+      <label for="usuarioAdmin">Usuario</label>
+      <input type="text" id="usuarioAdmin" autocomplete="username" required>
+
+      <label for="claveAdmin">Contraseña</label>
+      <input type="password" id="claveAdmin" autocomplete="current-password" required>
+
+      <button type="submit" class="boton">Ingresar al panel</button>
+      <p id="mensajeLogin" role="status"></p>
+      <button type="button" id="volverInicio" class="boton boton-secundario">Volver al inicio</button>
+      <p class="aviso-demo">Acceso de demostración del proyecto escolar.</p>
+    </form>
+  </section>
+
+  <!-- PANEL ADMINISTRADOR -->
+  <section id="panelAdministrador" hidden>
+    <aside class="sidebar">
+      <div class="logo">
+        <div class="marca marca-clara">SZ</div>
+        <div class="logo-texto">
+          <h2>SAFEZONE</h2>
+          <small>Panel administrativo</small>
+        </div>
+      </div>
+
+      <nav class="menu">
+        <a href="#resumen">Resumen general</a>
+        <a href="#gestionReportes">Gestión de reportes</a>
+        <a href="#areasInstitucionales">Áreas institucionales</a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <p>Administrador</p>
+        <small>Gestión de seguridad escolar</small>
+        <button id="cerrarSesion" class="boton boton-salir">Cerrar sesión</button>
+      </div>
+    </aside>
+
+    <main class="contenido">
+      <header>
+        <div>
+          <h2>Panel de control</h2>
+          <p>Resumen de situaciones registradas en SAFEZONE.</p>
+        </div>
+        <div class="usuario">
+          <div><strong>Administrador</strong><small>Cuenta SAFEZONE</small></div>
+          <div class="avatar">SZ</div>
+        </div>
+      </header>
+
+      <section id="resumen">
+        <h2 class="titulo">Resumen de reportes</h2>
+        <div class="estadisticas">
+          <article class="tarjeta"><span>Total de reportes</span><h2 id="totalReportes">0</h2><p>Registros almacenados</p></article>
+          <article class="tarjeta pendiente"><span>Pendientes</span><h2 id="totalPendientes">0</h2><p>Esperan revisión</p></article>
+          <article class="tarjeta revision"><span>En revisión</span><h2 id="totalRevision">0</h2><p>En proceso de atención</p></article>
+          <article class="tarjeta solucionado"><span>Solucionados</span><h2 id="totalSolucionados">0</h2><p>Atendidos</p></article>
+        </div>
+      </section>
+
+      <section id="gestionReportes" class="seccion-admin">
+        <h2 class="titulo">Gestión de reportes</h2>
+        <p class="texto-ayuda">Consulta los reportes y actualiza su estado.</p>
+        <div class="tabla-contenedor">
+          <table>
+            <thead>
+              <tr>
+                <th>Código</th>
+                <th>Fecha del reporte</th>
+                <th>Reportante</th>
+                <th>Curso</th>
+                <th>Área</th>
+                <th>Tipo</th>
+                <th>Prioridad</th>
+                <th>Descripción</th>
+                <th>Fotografía</th>
+                <th>Estado</th>
+                <th>Fecha de solución</th>
+                <th>Acción</th>
+              </tr>
+            </thead>
+            <tbody id="tablaReportes">
+              <tr><td colspan="12" class="vacio">Todavía no hay reportes registrados.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="areasInstitucionales" class="seccion-admin">
+        <h2 class="titulo">Áreas institucionales</h2>
+        <div class="areas-grid">
+          <article class="area-card"><div>🌳</div><h3>Patio principal</h3></article>
+          <article class="area-card"><div>🏟️</div><h3>Cancha deportiva</h3></article>
+          <article class="area-card"><div>🌿</div><h3>Áreas verdes</h3></article>
+          <article class="area-card"><div>🏫</div><h3>Aulas</h3></article>
+          <article class="area-card"><div>💻</div><h3>Laboratorios</h3></article>
+          <article class="area-card"><div>🚪</div><h3>Pasillos y escaleras</h3></article>
+          <article class="area-card"><div>📚</div><h3>Biblioteca</h3></article>
+          <article class="area-card"><div>🍎</div><h3>Bar escolar y comedor</h3></article>
+          <article class="area-card"><div>🚻</div><h3>Baños</h3></article>
+        </div>
+      </section>
+    </main>
+  </section>
+
+</body>
+</html>
